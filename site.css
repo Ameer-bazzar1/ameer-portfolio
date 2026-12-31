@@ -138,6 +138,43 @@ section[id], footer[id] { scroll-margin-top: 0; }
 .btn-dark { background: var(--navy); color: #fff; }
 .btn-dark:hover { background: var(--navy-2); }
 
+/* Case study */
+.hero a:not(.btn) { color: #fff; }
+.stage-one { padding-bottom: 0; }
+.stage-one .shot { width: 100%; }
+.under .btn { grid-column: 2; justify-self: start; }
+.brief { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem 2.5rem; margin-top: 3rem; padding-block: 1.75rem; border-block: 1px solid var(--line); }
+.brief dt { color: var(--soft); font-size: 0.975rem; }
+.brief dd { font-weight: 650; line-height: 1.4; margin-top: 0.2rem; }
+.case { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 1.25rem 3.5rem; padding-top: var(--gap); }
+.case.last { padding-block: 0 var(--gap); }
+.data { margin-top: 0; }
+.case + .data { margin-top: var(--gap); }
+.case h2 { font-size: clamp(1.7rem, 3vw, 2.25rem); }
+.text { max-width: 46rem; }
+.text p { color: var(--soft); margin-top: 1rem; }
+.text .big { color: var(--ink); font-size: clamp(1.3rem, 2.4vw, 1.65rem); font-weight: 600; line-height: 1.35; margin-top: 0; }
+.problem { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; align-items: start; margin-top: 3rem; padding-top: 2.25rem; border-top: 1px solid #c2cad9; }
+.problem p { color: var(--soft); margin-top: 0.75rem; }
+.table-wrap { background: #fff; border-radius: 12px; padding: 1.25rem 1.5rem; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+caption { text-align: left; color: var(--soft); font-size: 0.975rem; padding-bottom: 0.75rem; }
+th, td { padding: 0.65rem 0; text-align: right; border-top: 1px solid var(--line); vertical-align: top; }
+th:first-child { text-align: left; font-weight: 400; }
+thead th { border-top: 0; font-weight: 650; line-height: 1.35; }
+thead span { display: block; font-weight: 400; color: var(--soft); font-size: 0.925rem; }
+tfoot th, tfoot td { border-top: 2px solid var(--ink); font-weight: 750; font-size: 1.15rem; }
+tfoot th:first-child { font-weight: 750; }
+tfoot td { color: var(--rust); }
+.steps { background: var(--navy); color: var(--pale); border-radius: 12px; padding: 0.75rem 1.5rem; }
+.steps li { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding-block: 0.85rem; }
+.steps li + li { border-top: 1px solid #2b4069; }
+.steps strong { color: var(--orange); font-weight: 700; }
+.people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem 3rem; margin-block: 2.5rem 3rem; }
+.people p { color: var(--soft); margin-top: 0.6rem; }
+figure { margin: 0; }
+figcaption { color: var(--soft); font-size: 0.975rem; margin-top: 0.9rem; }
+
 /* Contact */
 .contact { background: var(--navy); color: #fff; padding-block: var(--gap) 2rem; }
 .contact h2 { max-width: 18ch; font-size: clamp(2.1rem, 5vw, 3.75rem); }
@@ -155,10 +192,13 @@ section[id], footer[id] { scroll-margin-top: 0; }
 }
 
 @media (max-width: 52rem) {
-  .journey li, .under, .data-grid, .jobs > li, .more { grid-template-columns: minmax(0, 1fr); }
+  .journey li, .under, .data-grid, .jobs > li, .more, .case, .problem, .people { grid-template-columns: minmax(0, 1fr); }
   .journey li { padding-left: 3.5rem; }
   .journey li .shot { margin-left: -3.5rem; width: calc(100% + 3.5rem); max-width: none; position: relative; z-index: 1; }
   .note { margin-left: 0; }
+  .under .btn { grid-column: 1; }
+  .brief { grid-template-columns: 1fr 1fr; }
+  .top .stage-one { padding-bottom: 0; }
   .sales-grid { grid-template-columns: minmax(0, 1fr); }
   .talk-phone { grid-column: 1; grid-row: auto; width: min(70%, 17rem); margin-inline: auto; }
   .facts dl { grid-template-columns: 1fr 1fr; }
@@ -168,7 +208,7 @@ section[id], footer[id] { scroll-margin-top: 0; }
   .bar { padding-block: 1rem 0.5rem; }
   .bar nav { width: 100%; justify-content: space-between; gap: 0.75rem; }
   .bar nav a { font-size: 0.9rem; }
-  .bar nav .nav-contact { display: none; }
+  .bar nav .nav-contact, .bar nav .nav-data { display: none; }
   .btn { width: 100%; justify-content: center; }
   .stage-wide { width: 100%; }
   .stage-phone { width: 32%; right: -0.25rem; border-radius: 10px; }
