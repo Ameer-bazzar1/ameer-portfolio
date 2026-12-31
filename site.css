@@ -193,6 +193,19 @@ tfoot td { color: var(--rust); }
 .plain li { margin-top: 0.4rem; }
 .case.end:last-child, main > .case:last-child { padding-bottom: var(--gap); }
 
+/* AI */
+.ai { background: var(--navy); color: #fff; }
+.ai .intro p, .ai-list p { color: var(--pale); }
+.ai-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 3rem 4rem; align-items: start; margin-top: 3.5rem; }
+.ai-list { display: grid; grid-template-columns: 1fr 1fr; gap: 2.25rem 2.5rem; }
+.ai-list p { margin-top: 0.5rem; }
+.trace { margin: 0; background: #fff; color: var(--ink); border-radius: 14px; padding: 1.5rem 1.75rem; }
+.trace figcaption { font-weight: 650; padding-bottom: 0.9rem; }
+.trace li { padding-block: 0.85rem; border-top: 1px solid var(--line); font-weight: 600; line-height: 1.45; }
+.trace span { display: block; color: var(--soft); font-weight: 400; font-size: 0.95rem; }
+.trace code { font: 500 0.95rem/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--rust); overflow-wrap: anywhere; }
+.trace li:last-child { padding-bottom: 0; }
+
 /* Contact */
 .contact { background: var(--navy); color: #fff; padding-block: var(--gap) 2rem; }
 .contact h2 { max-width: 18ch; font-size: clamp(2.1rem, 5vw, 3.75rem); }
@@ -210,7 +223,7 @@ tfoot td { color: var(--rust); }
 }
 
 @media (max-width: 52rem) {
-  .journey li, .under, .data-grid, .jobs > li, .case, .problem, .about, .other-list, .feature, .skill-list > div { grid-template-columns: minmax(0, 1fr); }
+  .journey li, .under, .data-grid, .jobs > li, .case, .problem, .about, .other-list, .feature, .skill-list > div, .ai-grid { grid-template-columns: minmax(0, 1fr); }
   .journey li { padding-left: 3.5rem; }
   .journey li .shot { margin-left: -3.5rem; width: calc(100% + 3.5rem); max-width: none; position: relative; z-index: 1; }
   .note { margin-left: 0; }
@@ -230,7 +243,7 @@ tfoot td { color: var(--rust); }
   .stage-wide { width: 100%; }
   .stage-phone { width: 32%; right: -0.25rem; border-radius: 10px; }
   .top { background: linear-gradient(var(--navy) 0 calc(100% - 6rem), var(--paper) calc(100% - 6rem)); }
-  .under ul, .talk { grid-template-columns: 1fr; }
+  .under ul, .talk, .ai-list { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {

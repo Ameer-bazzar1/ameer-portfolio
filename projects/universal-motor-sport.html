@@ -283,8 +283,12 @@
           <p class="big">AI helps the owner get answers, and it helped me build faster without lowering the standard.</p>
           <p>
             Inside the system, I built an assistant on the Claude API. The owner asks a question in plain words, and the
-            assistant looks up the answer with read-only tools. Every number comes from the shop’s own records. It
-            cannot change anything, and it is never given customer names or phone numbers.
+            assistant chooses among 19 read-only tools to look up the answer. Every number comes from the shop’s own records. It
+            cannot change anything, and its tools never return customer names or phone numbers.
+          </p>
+          <p>
+            I also planned for the ways AI fails. Each question has a time limit, a cost record and a daily cap. A wrong
+            lookup is corrected instead of breaking the page, and dedicated tests cover all of it.
           </p>
           <p>
             During development, I directed AI coding agents with Claude Code across more than 250 pull requests. The

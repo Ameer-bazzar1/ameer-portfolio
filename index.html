@@ -60,6 +60,7 @@
         <a class="name" href="#top">Ameer Bazzar</a>
         <nav aria-label="Main">
           <a href="#about">About</a>
+          <a href="#ai">AI</a>
           <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
@@ -69,7 +70,7 @@
       <div class="hero wrap">
         <h1><span>Ameer Bazzar.</span> Backend and reliability engineer.</h1>
         <div class="hero-side">
-          <p>I keep cloud systems running at Nokia, and I build complete products from the database to the screen. Based in Palestine, open to remote work and relocation.</p>
+          <p>I keep cloud systems running at Nokia, and I use AI to build complete products, from the database to the screen. Based in Palestine, open to remote work and relocation.</p>
           <div class="actions">
             <a class="btn btn-main" href="assets/AmeerBazzar_CV.pdf" target="_blank" rel="noopener">Open my CV</a>
             <a class="btn btn-line" href="#projects">See my projects</a>
@@ -93,10 +94,47 @@
             Sport, a tire and auto parts business in the U.S. Virgin Islands. I also work with the business as Sales
             Manager, so I hear directly what customers need.
           </p>
-          <p>
-            AI tools are a core part of how I work. I direct AI coding agents such as Claude Code to design, build
-            and test software, and I build AI into the products themselves. I check the result with tests, not trust.
-          </p>
+        </div>
+      </section>
+
+      <section class="ai" id="ai" aria-labelledby="ai-title">
+        <div class="wrap section">
+          <div class="intro">
+            <h2 id="ai-title">I build with AI, and I build AI into products</h2>
+            <p>
+              AI is part of how I work, from the first design to the last test. I know what it does well, where it
+              fails, and how to put safe limits around it.
+            </p>
+          </div>
+          <div class="ai-grid">
+            <ul class="ai-list">
+              <li>
+                <h3>AI coding agents</h3>
+                <p>I directed Claude Code through design, code, tests and review across more than 250 pull requests on one production system.</p>
+              </li>
+              <li>
+                <h3>LLM applications</h3>
+                <p>I built an assistant on the Claude API that chooses among 19 tools, reads the business’s own data and explains the answer in plain words.</p>
+              </li>
+              <li>
+                <h3>Safety and trust</h3>
+                <p>The assistant is read-only. It takes every number from a tool, its tools never return customer names or phone numbers, and it treats retrieved data as information, not instructions.</p>
+              </li>
+              <li>
+                <h3>Cost and quality</h3>
+                <p>Every question has a cost record, a time limit and a daily cap. Dedicated tests cover wrong lookups, endless loops, failures and access rights.</p>
+              </li>
+            </ul>
+            <figure class="trace">
+              <figcaption>How one question is answered (example)</figcaption>
+              <ol>
+                <li><span>The owner asks</span>How many 225/45R17 tires do we have?</li>
+                <li><span>The model picks a tool</span><code>find_stock("225/45R17")</code></li>
+                <li><span>The system returns real records</span><code>in_stock: 12, on_the_way: 8</code></li>
+                <li><span>The owner reads</span>You have 12 in stock, and 8 more are on the way.</li>
+              </ol>
+            </figure>
+          </div>
         </div>
       </section>
 
@@ -216,7 +254,7 @@
             <div><dt>Frameworks</dt><dd>Django, Django REST, Spring Boot, Kafka, Celery, Flutter, Tailwind CSS, Electron</dd></div>
             <div><dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, Aerospike, SQLite, Redis</dd></div>
             <div><dt>Cloud and reliability</dt><dd>Kubernetes, Docker, AWS, CI/CD, Prometheus, Grafana, ELK stack, Linux</dd></div>
-            <div><dt>AI tools and engineering</dt><dd>Claude Code, Claude API, AI coding agents, LLM tool use, prompt engineering</dd></div>
+            <div><dt>AI tools and engineering</dt><dd>Claude Code, Claude API, AI coding agents, LLM tool use, prompt engineering, AI safety limits, cost control</dd></div>
             <div><dt>Testing</dt><dd>Robot Framework, Apache JMeter, Nutest, automated and concurrency tests</dd></div>
             <div><dt>Education</dt><dd>Bachelor of Engineering, Birzeit University. Technical team, Google Developer Student Club.</dd></div>
             <div><dt>Competitions</dt><dd>IEEExtreme, Google Hash Code, Google Kickstart</dd></div>
