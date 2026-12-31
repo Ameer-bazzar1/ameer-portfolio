@@ -1,24 +1,10 @@
-# Ameer Bazzar — hiring brief (static site)
+# Ameer Bazzar: portfolio
 
-Single-page portfolio summarizing experience, DORAK, and a downloadable CV.
+A static page about the Universal Motor Sport system (umsmotor.com) and the work behind it.
 
-## Run locally
+- `index.html`, `site.css`, `site.js`: the main page
+- `dorak.html`, `styles.css`, `dorak-study.css`: the DORAK case study
+- `assets/ums/`: screens of the system, with sample data only
+- `assets/AmeerBazzar_CV.pdf`: the CV the page links to
 
-Open `index.html` in a browser, or serve the folder:
-
-```powershell
-cd c:\rosca-app\portfolio
-python -m http.server 8080
-```
-
-Then visit http://localhost:8080
-
-## Deploy
-
-Upload the `portfolio` folder to any static host (GitHub Pages, Netlify, Cloudflare Pages, etc.). Keep `assets/AmeerBazzar_CV.pdf` in place for the download link.
-
-## Customize
-
-- Update copy in `index.html`
-- Replace `assets/AmeerBazzar_CV.pdf` when your CV changes
-- Add links (LinkedIn, GitHub) in the contact section if you want
+To look at it locally: `python -m http.server 8080`, then open http://localhost:8080
