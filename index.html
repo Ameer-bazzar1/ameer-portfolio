@@ -27,7 +27,7 @@
           <a href="#system">The system</a>
           <a href="#data">The data</a>
           <a href="#sales">Sales</a>
-          <a href="#background">Background</a>
+          <a href="#experience">Experience</a>
           <a class="nav-contact" href="#contact">Contact</a>
         </nav>
       </header>
@@ -39,6 +39,9 @@
             Universal Motor Sport sells tires and auto parts in St. Thomas, U.S. Virgin Islands. I created its
             website, its sales counter, its stock control and the data underneath, and I work with the business
             as Sales Manager.
+          </p>
+          <p>
+            I am also a software engineer with experience at Nokia and Nutanix.
           </p>
           <div class="actions">
             <a class="btn btn-main" href="https://wa.me/972568429238" target="_blank" rel="noopener">Message me on WhatsApp</a>
@@ -214,25 +217,99 @@
         </div>
       </section>
 
-      <section class="wrap section background" id="background" aria-labelledby="background-title">
-        <h2 id="background-title">The engineering behind it</h2>
-        <div>
-          <p>
-            I bring the standards of large-scale software to a business that serves people face to face. My
-            background is in backend and reliability engineering, on systems where downtime and wrong numbers are
-            not acceptable.
-          </p>
-          <ul class="roles">
-            <li><strong>Nokia</strong><span>SRE development engineer, via Exalt Technologies</span><span>2025 to now</span></li>
-            <li><strong>Nutanix</strong><span>Backend engineer, disaster recovery, via Exalt Technologies</span><span>2023 to 2025</span></li>
-            <li><strong>Nokia</strong><span>Backend engineer, real-time charging, via Exalt Technologies</span><span>2022 to 2023</span></li>
-            <li><strong>Birzeit University</strong><span>Bachelor of Engineering</span><span></span></li>
-          </ul>
-          <p>
-            Universal Motor Sport is built with Python, Django, PostgreSQL and Tailwind CSS. I also created
-            <a id="dorak" href="dorak.html">DORAK, a group savings app</a>.
-            <a href="assets/AmeerBazzar_CV.pdf" target="_blank" rel="noopener">Read my CV</a>.
-          </p>
+      <section class="experience" id="experience" aria-labelledby="experience-title">
+        <div class="wrap section">
+          <div class="intro">
+            <h2 id="experience-title">Trained on systems that cannot go down</h2>
+            <p>
+              I am a software engineer with experience in telecom and cloud infrastructure. Since 2022 I have worked
+              through Exalt Technologies on products for Nokia and Nutanix, from real-time charging to disaster
+              recovery to site reliability. Universal Motor Sport is built with the same discipline.
+            </p>
+          </div>
+
+          <ol class="jobs">
+            <li>
+              <div class="job-head">
+                <h3>Nokia</h3>
+                <p>SRE Development Engineer</p>
+                <p>March 2025 to now</p>
+              </div>
+              <div>
+                <p class="job-sum">I keep cloud-native systems reliable, observable and easy to deploy.</p>
+                <ul>
+                  <li>Design automation tools that improve reliability and remove manual operational work.</li>
+                  <li>Improve CI/CD pipelines for faster and more consistent deployments across environments.</li>
+                  <li>Monitor health and performance with Prometheus, Grafana and the ELK stack, with proactive alerting.</li>
+                  <li>Work on Kubernetes clusters to improve orchestration, scaling and resilience.</li>
+                  <li>Troubleshoot complex issues with cross-functional teams to raise uptime.</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="job-head">
+                <h3>Nutanix</h3>
+                <p>Backend Engineer</p>
+                <p>October 2023 to March 2025</p>
+              </div>
+              <div>
+                <p class="job-sum">I worked on disaster recovery: keeping critical workloads running when a whole site fails.</p>
+                <ul>
+                  <li>Worked on Prism Central recovery for virtual machines and volume groups, targeting zero data loss.</li>
+                  <li>Configured planned and unplanned failover, and live migration between clusters.</li>
+                  <li>Automated recovery workflows with the Nutanix Nutest framework.</li>
+                  <li>Wrote full test plans that validate recovery from end to end.</li>
+                </ul>
+                <p class="job-tools">Python, C++, Nutest, Docker, Kubernetes, AWS, PostgreSQL</p>
+              </div>
+            </li>
+            <li>
+              <div class="job-head">
+                <h3>Nokia</h3>
+                <p>Backend Engineer, Convergent Charging</p>
+                <p>September 2022 to October 2023</p>
+              </div>
+              <div>
+                <p class="job-sum">I built features for the platform telecom operators use to charge voice, data and SMS in real time.</p>
+                <ul>
+                  <li>Built bonus-bucket management in its own microservice, driven by charging and recharge times.</li>
+                  <li>Tuned responsiveness with JMeter performance tests and Prometheus monitoring.</li>
+                  <li>Optimized data storage and retrieval with Aerospike.</li>
+                  <li>Refactored the Python code that generates and displays call detail records.</li>
+                  <li>Tested APIs with Robot Framework and took an active part in code reviews.</li>
+                </ul>
+                <p class="job-tools">Java, Spring Boot, Python, Kafka, Aerospike, Linux, Prometheus</p>
+              </div>
+            </li>
+          </ol>
+
+          <div class="more">
+            <div>
+              <h3>Skills</h3>
+              <dl>
+                <dt>Languages</dt><dd>Python, Java, C, C++, Dart</dd>
+                <dt>Backend and mobile</dt><dd>Django, Spring Boot, Flutter</dd>
+                <dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, Aerospike, SQLite</dd>
+                <dt>Platform</dt><dd>Docker, Kubernetes, AWS, Prometheus, Grafana, CI/CD</dd>
+              </dl>
+            </div>
+            <div>
+              <h3>Other work</h3>
+              <dl>
+                <dt id="dorak"><a href="dorak.html">DORAK</a></dt><dd>A group savings app for iOS and Android, in English and Arabic, built with Flutter and Django.</dd>
+                <dt>Smart E-Nose</dt><dd>My graduation project: machine learning that analyzes breath for early lung cancer research.</dd>
+              </dl>
+            </div>
+            <div>
+              <h3>Education</h3>
+              <dl>
+                <dt>Birzeit University</dt><dd>Bachelor of Engineering. Technical team, Google Developer Student Club.</dd>
+                <dt>Competitions</dt><dd>IEEExtreme, Google Hash Code and Google Kickstart.</dd>
+                <dt>Spoken languages</dt><dd>Arabic (native), English (fluent)</dd>
+              </dl>
+            </div>
+          </div>
+          <a class="btn btn-dark" href="assets/AmeerBazzar_CV.pdf" target="_blank" rel="noopener">Read my CV</a>
         </div>
       </section>
     </main>
