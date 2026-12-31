@@ -1,11 +1,10 @@
 # Ameer Bazzar: portfolio
 
-A static page about the Universal Motor Sport system (umsmotor.com) and the work behind it.
-
-- `index.html`, `site.css`, `site.js`: the main page
-- `case-study.html`: the Universal Motor Sport case study
-- `dorak.html`, `styles.css`, `dorak-study.css`: the DORAK page
+- `index.html`: about, experience, projects, skills and contact
+- `projects/`: the Universal Motor Sport and DORAK case studies
+- `site.css`, `site.js`: styles, and the tire size reader
+- `assets/AmeerBazzar_CV.pdf`: the CV
 - `assets/ums/`: screens of the system, with sample data only
-- `assets/AmeerBazzar_CV.pdf`: the CV the page links to
+- `case-study.html`, `dorak.html`: send old links to the new pages
 
 To look at it locally: `python -m http.server 8080`, then open http://localhost:8080
