@@ -50,7 +50,7 @@
       <section class="wrap" aria-label="Project summary">
         <dl class="brief">
           <div><dt>My role</dt><dd>Creator of the system, and Sales Manager</dd></div>
-          <div><dt>What it covers</dt><dd>Website, counter, stock, suppliers, workshop, reports</dd></div>
+          <div><dt>What it covers</dt><dd>Website, online orders and payment, counter, stock, suppliers, workshop, reports</dd></div>
           <div><dt>Languages</dt><dd>Python, JavaScript, HTML, CSS, SQL</dd></div>
           <div><dt>Built with</dt><dd>Django, PostgreSQL, Tailwind CSS, Electron, Claude API</dd></div>
           <div><dt>Hosted on</dt><dd>Render, with photos in cloud storage</dd></div>
@@ -277,6 +277,20 @@
         </div>
       </section>
 
+      <section class="wrap case" aria-labelledby="pay-title">
+        <h2 id="pay-title">Online ordering and payment</h2>
+        <div class="text">
+          <p class="big">I built the complete order flow, from the cart to card payment, pickup or delivery.</p>
+          <ul class="plain">
+            <li>Card payment is integrated through Clover’s hosted checkout, so no card number ever reaches the shop’s system.</li>
+            <li>Parts are held for 20 minutes while the customer pays, so the counter cannot sell them to someone else.</li>
+            <li>Prices, offers and stock are checked again on the server at every step.</li>
+            <li>Payment messages are accepted only with a valid signature, and a repeated message changes nothing.</li>
+            <li>A paid order becomes a normal sale, with its own receipt, stock record and refund process.</li>
+          </ul>
+        </div>
+      </section>
+
       <section class="wrap case" aria-labelledby="ai-title">
         <h2 id="ai-title">Where AI fits in</h2>
         <div class="text">
@@ -345,9 +359,6 @@
           <p>
             The tests cover money, stock, permissions, imports and what a customer is allowed to see, so new features
             do not break old promises.
-          </p>
-          <p>
-            Online card payment through Clover is also built and ready to connect.
           </p>
           <p>
             The result that matters most is simpler. The person at the counter can give a customer a clear answer, and the
