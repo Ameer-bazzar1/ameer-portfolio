@@ -2,396 +2,257 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Ameer Bazzar — SRE and backend engineer. Cloud-native systems, automation, and DORAK product work."
-    />
-    <title>Ameer Bazzar · Developer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ameer Bazzar · Creator of the Universal Motor Sport system</title>
+    <meta name="description" content="Ameer Bazzar designed and built the website, sales, stock and data system behind Universal Motor Sport, a tire and auto parts business in the U.S. Virgin Islands, and serves as its Sales Manager." />
+    <link rel="canonical" href="https://ameer-bazzar1.github.io/ameer-portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ameer-bazzar1.github.io/ameer-portfolio/" />
+    <meta property="og:title" content="Ameer Bazzar · Creator of the Universal Motor Sport system" />
+    <meta property="og:description" content="One system for the website, the counter, the stock room and the books of a tire and auto parts business." />
+    <meta property="og:image" content="https://ameer-bazzar1.github.io/ameer-portfolio/assets/ums/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0b1a33" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="site.css" />
   </head>
   <body>
-    <div class="grain" aria-hidden="true"></div>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <header class="site-header">
-      <a class="logo" href="#top">Ameer Bazzar</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        Menu
-      </button>
-      <nav id="site-nav" class="site-nav">
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#dorak">DORAK</a>
-        <a href="dorak.html">Case study</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-        <a href="https://github.com/Ameer-bazzar1" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/ameer-bazzar-447011217" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a class="nav-cta" href="assets/AmeerBazzar_CV.pdf" download>Download CV</a>
-      </nav>
-    </header>
+    <div class="top" id="top">
+      <header class="bar wrap">
+        <a class="name" href="#top">Ameer Bazzar</a>
+        <nav aria-label="Main">
+          <a href="#system">The system</a>
+          <a href="#data">The data</a>
+          <a href="#sales">Sales</a>
+          <a href="#background">Background</a>
+          <a class="nav-contact" href="#contact">Contact</a>
+        </nav>
+      </header>
 
-    <main id="top">
-      <section class="hero">
-        <p class="kicker">Available for hire · Backend · SRE · Product</p>
-        <h1>
-          Reliable systems,
-          <span class="accent-line">products people use.</span>
-        </h1>
-        <p class="lead">
-          SRE development engineer at Nokia (Exalt Technologies), with backend experience at Nutanix
-          and Nokia Convergent Charging. I focus on automation, monitoring, and solid APIs—and I
-          ship mobile products end to end, including <strong>DORAK</strong>, a group savings platform.
-        </p>
-        <p class="hero-location">Based in Palestine · open to remote and relocation</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:Bazzarameer3@gmail.com">Email me</a>
-          <a class="btn btn-ghost" href="tel:+972568429238">Call</a>
-          <a class="btn btn-ghost" href="assets/AmeerBazzar_CV.pdf" target="_blank" rel="noopener"
-            >Open CV</a
-          >
-        </div>
-        <ul class="hero-stats" aria-label="Highlights">
-          <li>
-            <span class="stat-value">5+ years</span>
-            <span class="stat-label">Production engineering</span>
-          </li>
-          <li>
-            <span class="stat-value">SRE stack</span>
-            <span class="stat-label">Kubernetes, Prometheus, CI/CD</span>
-          </li>
-          <li>
-            <span class="stat-value">DORAK</span>
-            <span class="stat-label">Flutter and Django · English and Arabic</span>
-          </li>
-        </ul>
-      </section>
-
-      <section id="about" class="section">
-        <header class="section-head">
-          <span class="kicker">About</span>
-          <h2>Engineering with an operations mindset</h2>
-        </header>
-        <div class="about-grid">
-          <div class="prose">
-            <p>
-              I’m Ameer Bazzar, a software engineer focused on cloud-native reliability and backend
-              services. Day to day I design automation, improve CI/CD, and keep systems observable with
-              Prometheus, Grafana, and the ELK stack.
-            </p>
-            <p>
-              Before moving into SRE, I worked on charging platforms, disaster recovery, and data-heavy
-              backends—Java and Spring Boot, Python, Aerospike, Kafka, and Kubernetes in telecom and
-              infrastructure environments.
-            </p>
-            <p>
-              I also build and maintain <strong>DORAK</strong>, a Flutter app (English and Arabic)
-              with a Django backend for group savings, payments, notifications, and admin tools.
-            </p>
-          </div>
-          <div class="meta-block">
-            Bachelor of Engineering, Birzeit University · Google Developer Student Club (technical
-            team) · Arabic (native) · English (fluent)
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <h1 id="hero-title">I built the system behind Universal Motor Sport.</h1>
+        <div class="hero-side">
+          <p>
+            Universal Motor Sport sells tires and auto parts in St. Thomas, U.S. Virgin Islands. I created its
+            website, its sales counter, its stock control and the data underneath, and I work with the business
+            as Sales Manager.
+          </p>
+          <div class="actions">
+            <a class="btn btn-main" href="https://wa.me/972568429238" target="_blank" rel="noopener">Message me on WhatsApp</a>
+            <a class="btn btn-line" href="https://umsmotor.com" target="_blank" rel="noopener">Visit umsmotor.com</a>
           </div>
         </div>
       </section>
 
-      <section id="experience" class="section section-alt">
-        <header class="section-head">
-          <span class="kicker">Experience</span>
-          <h2>Where I’ve worked</h2>
-        </header>
-        <ol class="timeline">
+      <div class="stage wrap">
+        <img class="shot stage-wide" src="assets/ums/website.webp" width="1600" height="843" alt="The Universal Motor Sport website, with a search box for a part, a car or a tire size" fetchpriority="high" />
+        <img class="shot stage-phone" src="assets/ums/sell-phone.webp" width="640" height="1385" alt="The staff sales screen on a phone" />
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="wrap facts" aria-label="The system in numbers">
+        <dl>
+          <div><dt>automated tests in the code</dt><dd>5,490</dd></div>
+          <div><dt>car models in the fitment database</dt><dd>1,072</dd></div>
+          <div><dt>engines matched to those cars</dt><dd>2,268</dd></div>
+          <div><dt>languages on the website</dt><dd>3</dd></div>
+        </dl>
+      </section>
+
+      <section class="wrap section" id="system" aria-labelledby="system-title">
+        <div class="intro">
+          <h2 id="system-title">One system, from the supplier’s invoice to the customer’s receipt</h2>
+          <p>
+            Most shops run on a cash register, a few spreadsheets and somebody’s memory. This one runs on a single
+            system. Every screen reads the same records, so the counter, the stock room, the website and the owner
+            always see the same truth. Follow one part through it.
+          </p>
+        </div>
+
+        <ol class="journey">
           <li>
-            <div class="time">Mar 2025 — now</div>
-            <article class="card">
-              <h3>SRE development engineer</h3>
-              <p class="org">Nokia · Exalt Technologies</p>
-              <p class="role-summary">
-                Reliability, scalability, and efficiency for cloud-native systems—combining software
-                engineering with operations: automation, infrastructure optimization, and high
-                availability.
+            <div class="words">
+              <h3>Order it before it runs out</h3>
+              <p>
+                The system studies how fast each part sells, how long its supplier takes and what is already on the
+                way. Then it says what to order, how many and by when, and prepares the order file for the supplier.
               </p>
-              <ul>
-                <li>
-                  Designed and implemented automation tools to improve reliability and cut manual
-                  operational work.
-                </li>
-                <li>
-                  Enhanced CI/CD pipelines to speed up deployments and keep delivery consistent across
-                  environments.
-                </li>
-                <li>
-                  Monitored health and performance with Prometheus, Grafana, and the ELK stack, including
-                  proactive alerting.
-                </li>
-                <li>
-                  Worked on Kubernetes clusters to improve orchestration, scaling, and resilience.
-                </li>
-                <li>
-                  Partnered with cross-functional teams to troubleshoot complex issues, raise uptime, and
-                  strengthen overall reliability.
-                </li>
-                <li>
-                  Contributed to internal frameworks and tooling that support high-availability services.
-                </li>
-              </ul>
-            </article>
+            </div>
+            <img class="shot" src="assets/ums/order.webp" width="1400" height="840" loading="lazy" alt="The What to order screen, listing parts to order now and parts already on the way" />
           </li>
           <li>
-            <div class="time">Oct 2023 — Mar 2025</div>
-            <article class="card">
-              <h3>Backend engineer</h3>
-              <p class="org">Nutanix · Exalt Technologies</p>
-              <p class="role-summary">
-                Hyper-converged infrastructure and hybrid multi-cloud—focused on disaster recovery,
-                failover, and automated validation for critical workloads.
+            <div class="words">
+              <h3>Know what it really cost</h3>
+              <p>
+                When a delivery arrives, shipping, duty and tax are spread across every piece in the box. The shop
+                prices from the true landed cost, not the number printed on the invoice. Orders, invoices, payments
+                and supplier credits stay connected.
               </p>
-              <ul>
-                <li>
-                  Disaster recovery with Nutanix solutions, targeting zero RPO and seamless failover for
-                  critical workloads.
-                </li>
-                <li>
-                  Prism Central–based DR for guest VMs and volume groups.
-                </li>
-                <li>
-                  Defined RPO and RTO aligned with business continuity and near-zero data loss goals.
-                </li>
-                <li>
-                  Configured planned, unplanned, and cross-cluster live migration failover for flexible,
-                  fast recovery.
-                </li>
-                <li>
-                  Automated DR workflows with the Nutanix Nutest framework for reliable operations.
-                </li>
-                <li>Built comprehensive test plans to validate DR workflows end to end.</li>
-              </ul>
-              <ul class="tag-list" aria-label="Technologies">
-                <li>Python</li>
-                <li>C++</li>
-                <li>Nutest</li>
-                <li>Docker</li>
-                <li>Kubernetes</li>
-                <li>AWS</li>
-                <li>PostgreSQL</li>
-              </ul>
-            </article>
+            </div>
+            <img class="shot" src="assets/ums/receive.webp" width="1400" height="840" loading="lazy" alt="The Receive a delivery screen, with quantities, invoice prices and shipping costs" />
           </li>
           <li>
-            <div class="time">Sep 2022 — Oct 2023</div>
-            <article class="card">
-              <h3>Backend engineer</h3>
-              <p class="org">Nokia Convergent Charging · Exalt Technologies</p>
-              <p class="role-summary">
-                Cloud-native real-time rating and charging for voice, data, and SMS—microservices,
-                performance, and telco-scale data stores.
+            <div class="words">
+              <h3>Sell it in seconds</h3>
+              <p>
+                Search or scan, choose cash or card, done. Offers, rewards and customer discounts are worked out
+                automatically. A discount over a person’s limit needs an owner’s approval. If the internet drops,
+                the counter keeps selling and sends the sales when the connection returns.
               </p>
-              <ul>
-                <li>
-                  Designed and implemented backend solutions for feature work across voice, data, and SMS
-                  charging in NCC.
-                </li>
-                <li>
-                  Built bonus-bucket management in a dedicated microservice using charging and recharge
-                  timing logic.
-                </li>
-                <li>
-                  Tracked CPU, memory, latency, and responsiveness with Prometheus-based monitoring.
-                </li>
-                <li>
-                  Integrated the microservice with the main platform via Maven-based workflows.
-                </li>
-                <li>
-                  Ran performance testing with Apache JMeter to improve system responsiveness.
-                </li>
-                <li>
-                  Refactored Python for Call Detail Record (CDR) generation and display.
-                </li>
-                <li>
-                  Implemented configurable HTTP status codes and strings for customer-defined session
-                  termination.
-                </li>
-                <li>Optimized storage and retrieval with Aerospike.</li>
-                <li>Validated APIs with Robot Framework; active participation in code reviews.</li>
-                <li>Coordinated delivery and cross-team work in Jira.</li>
-              </ul>
-              <ul class="tag-list" aria-label="Technologies">
-                <li>Java</li>
-                <li>Spring Boot</li>
-                <li>Python</li>
-                <li>Kafka</li>
-                <li>Aerospike</li>
-                <li>Gerrit</li>
-                <li>Linux</li>
-                <li>Prometheus</li>
-              </ul>
-            </article>
+            </div>
+            <img class="shot" src="assets/ums/sell.webp" width="1600" height="900" loading="lazy" alt="The New sale screen, with parts, services, the total and the Cash and Card buttons" />
+          </li>
+          <li>
+            <div class="words">
+              <h3>Bring the customer back</h3>
+              <p>
+                Each customer has a purchase history, a car service record, warranties and reward progress. The system
+                shows who has a reward waiting and who has stopped coming, so the next conversation starts with a
+                reason to call.
+              </p>
+            </div>
           </li>
         </ol>
+        <p class="note">Screens show sample data. No real customer or sales figures appear on this page.</p>
+
+        <div class="under">
+          <h3>Built to be trusted with money</h3>
+          <ul>
+            <li><strong>Stock that adds up.</strong> Every change is a permanent record of who, when and why. The shelf count is always the sum of those records.</li>
+            <li><strong>No double selling.</strong> Two people can press the button at the same moment. Only one of them gets the last piece, and tests prove it.</li>
+            <li><strong>The right access for each person.</strong> Thirteen separate permissions, two-step sign-in for owners, and screens that lock themselves.</li>
+            <li><strong>Ready for a bad day.</strong> Nightly backups, an activity log nobody can edit, and undo for imports.</li>
+          </ul>
+        </div>
       </section>
 
-      <section id="dorak" class="section">
-        <header class="section-head">
-          <span class="kicker">Featured product</span>
-          <h2>DORAK</h2>
-        </header>
-        <div class="dorak-grid">
-          <div class="dorak-intro">
-            <p class="dorak-tagline">Mobile group-savings app · Qatar</p>
+      <section class="data" id="data" aria-labelledby="data-title">
+        <div class="wrap section">
+          <div class="intro">
+            <h2 id="data-title">Clean data is what makes it work</h2>
             <p>
-              <strong>DORAK</strong> is a digital savings-circle app (like a jam‘iyya). I build and
-              maintain it. Members join groups, pay on a schedule, and get updates on their phone.
-              Admins review payments and run the groups from the same product.
+              Suppliers send spreadsheets with missing columns, mixed part numbers and cars written ten different
+              ways. I built the tools that turn those files into a catalog a customer can trust.
             </p>
-            <ul class="feature-list">
-              <li>iOS and Android app with Flutter, secure login, and fingerprint/face unlock.</li>
-              <li>Django REST backend, PostgreSQL, Celery background jobs, and live updates.</li>
-              <li>Push notifications. The whole app is available in English and Arabic.</li>
-              <li>Group management, payments, ID checks, two-factor login, and admin dashboards.</li>
-              <li>Deployed with Docker on Railway; extra device-security checks on the phone.</li>
-            </ul>
-            <ul class="tag-list" aria-label="Stack">
-              <li>Flutter</li>
-              <li>Django</li>
-              <li>PostgreSQL</li>
-              <li>Celery</li>
-              <li>Firebase</li>
-              <li>Railway</li>
-            </ul>
-            <div class="hero-actions dorak-proof">
-              <a class="btn btn-primary" href="dorak.html">Open case study</a>
-              <a class="btn btn-ghost" href="assets/DORAK_Case_Study.pdf" download>Download PDF</a>
-            </div>
           </div>
-          <aside class="dorak-panel" aria-label="DORAK architecture">
-            <div class="panel-block">
-              <span class="panel-title">Client</span>
-              <p>Flutter 3, Firebase messages, fingerprint/face login</p>
-            </div>
-            <div class="panel-block">
-              <span class="panel-title">Server</span>
-              <p>Django REST API, notifications, and background jobs</p>
-            </div>
-            <div class="panel-block">
-              <span class="panel-title">Operations</span>
-              <p>Docker, scheduled jobs, ready for production hosting</p>
-            </div>
-            <p class="panel-note">
-              DORAK source is private; case study + live demo on request.
-            </p>
-          </aside>
+
+          <div class="data-grid">
+            <form class="reader" id="reader" novalidate>
+              <label for="size">Try it. Type a tire size any way you like.</label>
+              <input id="size" name="size" type="text" value="P225 45ZR17 94V" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="30" aria-describedby="reader-note" />
+              <div class="tries" role="group" aria-label="Examples">
+                <button type="button">2254517</button>
+                <button type="button">lt265 70 17</button>
+                <button type="button">205-55-16</button>
+              </div>
+              <div aria-live="polite">
+                <output class="clean" id="clean" for="size">225/45R17</output>
+                <p id="explain">225 mm wide, sidewall 45% of the width, for a 17 inch wheel. About 25.0 inches tall.</p>
+              </div>
+              <p class="reader-note" id="reader-note">This follows the same reading rule for standard sizes as the shop’s own search.</p>
+            </form>
+
+            <dl class="work">
+              <div>
+                <dt>Which part fits which car</dt>
+                <dd>Parts are matched by year, make, model, engine and drive, built on U.S. government vehicle data. A customer can enter a VIN and the car fills itself in.</dd>
+              </div>
+              <div>
+                <dt>Imports that check first</dt>
+                <dd>Every spreadsheet is examined before anything is saved. The screen shows what is new, what will change and which rows need fixing. A finished import can be put back.</dd>
+              </div>
+              <div>
+                <dt>One part, many numbers</dt>
+                <dd>Factory, supplier and replacement numbers all lead to the same part. Dashes and spaces make no difference.</dd>
+              </div>
+              <div>
+                <dt>Prices with a safety net</dt>
+                <dd>A price that suddenly falls by half, triples or drops below cost is stopped and must be confirmed by a person.</dd>
+              </div>
+            </dl>
+          </div>
         </div>
       </section>
 
-      <section id="projects" class="section section-alt">
-        <header class="section-head">
-          <span class="kicker">More work</span>
-          <h2>Selected projects</h2>
-        </header>
-        <div class="project-grid">
-          <article class="card">
-            <h3>Smart E-Nose (graduation)</h3>
-            <p>Machine learning breath analysis for early lung cancer detection research.</p>
-          </article>
-          <article class="card">
-            <h3>Speech encoder–decoder</h3>
-            <p>Audio pipeline with PyAudio, SciPy, and Butterworth filtering.</p>
-          </article>
-          <article class="card">
-            <h3>Project distribution (Gen-AI)</h3>
-            <p>Genetic algorithms in Java and Python with a Java UI for fair allocation.</p>
-          </article>
-          <article class="card">
-            <h3>Virtual memory simulation</h3>
-            <p>LRU, FIFO, and clock MMU policies with scheduler sync in Java.</p>
-          </article>
+      <section class="wrap section" id="sales" aria-labelledby="sales-title">
+        <div class="sales-grid">
+          <div class="intro">
+            <h2 id="sales-title">I manage sales, so I built for the conversation</h2>
+            <p>
+              As Sales Manager for Universal Motor Sport, I see the business from the customer’s side as well as the
+              code’s. People rarely ask for a part number. They describe a car, a noise or a worn tire, and they want
+              a clear answer from someone they can trust.
+            </p>
+            <p>
+              That is why communication sits at the center of this system. It gives the person selling a quick,
+              honest answer, and gives the customer an easy way to say yes.
+            </p>
+          </div>
+          <ul class="talk">
+            <li>
+              <h3>Easy to reach</h3>
+              <p>WhatsApp, phone and email are one tap away, and the message already names the part and the car.</p>
+            </li>
+            <li>
+              <h3>Spoken in their language</h3>
+              <p>The website works in English, Spanish and French.</p>
+            </li>
+            <li>
+              <h3>Clear offers</h3>
+              <p>Written quotes, visible discounts and rewards the customer can follow.</p>
+            </li>
+            <li>
+              <h3>Trade relationships</h3>
+              <p>Mechanics and wholesale buyers have their own accounts and their own prices.</p>
+            </li>
+          </ul>
+          <img class="shot talk-phone" src="assets/ums/website-phone.webp" width="640" height="1385" loading="lazy" alt="The website on a phone, with Call, WhatsApp and Email buttons fixed at the bottom" />
         </div>
-        <div class="competitions">
-          <h3>Coding competitions</h3>
+      </section>
+
+      <section class="wrap section background" id="background" aria-labelledby="background-title">
+        <h2 id="background-title">The engineering behind it</h2>
+        <div>
           <p>
-            IEEExtreme · Google Hash Code (2020–2022) · Kickstart · Birzeit University contests
-            (2020, 2022)
+            I bring the standards of large-scale software to a business that serves people face to face. My
+            background is in backend and reliability engineering, on systems where downtime and wrong numbers are
+            not acceptable.
+          </p>
+          <ul class="roles">
+            <li><strong>Nokia</strong><span>SRE development engineer, via Exalt Technologies</span><span>2025 to now</span></li>
+            <li><strong>Nutanix</strong><span>Backend engineer, disaster recovery, via Exalt Technologies</span><span>2023 to 2025</span></li>
+            <li><strong>Nokia</strong><span>Backend engineer, real-time charging, via Exalt Technologies</span><span>2022 to 2023</span></li>
+            <li><strong>Birzeit University</strong><span>Bachelor of Engineering</span><span></span></li>
+          </ul>
+          <p>
+            Universal Motor Sport is built with Python, Django, PostgreSQL and Tailwind CSS. I also created
+            <a id="dorak" href="dorak.html">DORAK, a group savings app</a>.
+            <a href="assets/AmeerBazzar_CV.pdf" target="_blank" rel="noopener">Read my CV</a>.
           </p>
         </div>
       </section>
-
-      <section id="skills" class="section">
-        <header class="section-head">
-          <span class="kicker">Skills</span>
-          <h2>What I work with</h2>
-        </header>
-        <div class="skill-grid">
-          <div class="skill-card">
-            <h3>Languages</h3>
-            <p>Python, Java, C, C++, Dart (Flutter)</p>
-          </div>
-          <div class="skill-card">
-            <h3>Frameworks and data</h3>
-            <p>Spring Boot, Robot Framework, SQLite, MySQL, MongoDB, Aerospike, PostgreSQL</p>
-          </div>
-          <div class="skill-card">
-            <h3>Platform and tools</h3>
-            <p>Docker, Kubernetes, AWS, Git, GitLab, Gerrit, Jira, Prometheus, ML tooling</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section section-contact">
-        <header class="section-head">
-          <span class="kicker">Contact</span>
-          <h2>Get in touch</h2>
-        </header>
-        <p class="lead">
-          Looking for backend, SRE, or mobile product work? Send a short note about what you’re
-          building—I’ll reply with how I can help.
-        </p>
-        <ul class="contact-list">
-          <li>
-            <span>Email</span>
-            <a href="mailto:Bazzarameer3@gmail.com">Bazzarameer3@gmail.com</a>
-          </li>
-          <li>
-            <span>Phone</span>
-            <a href="tel:+972568429238">+972 56 842 9238</a>
-          </li>
-          <li>
-            <span>GitHub</span>
-            <a href="https://github.com/Ameer-bazzar1" target="_blank" rel="noopener noreferrer"
-              >github.com/Ameer-bazzar1</a
-            >
-          </li>
-          <li>
-            <span>LinkedIn</span>
-            <a
-              href="https://www.linkedin.com/in/ameer-bazzar-447011217"
-              target="_blank"
-              rel="noopener noreferrer"
-              >linkedin.com/in/ameer-bazzar</a
-            >
-          </li>
-        </ul>
-        <a class="btn btn-primary" href="assets/AmeerBazzar_CV.pdf" download>Download CV</a>
-      </section>
     </main>
 
-    <footer class="site-footer">
-      <p>
-        © <span id="year"></span> Ameer Bazzar ·
-        <a href="https://github.com/Ameer-bazzar1" target="_blank" rel="noopener noreferrer">GitHub</a>
-        ·
-        <a href="https://www.linkedin.com/in/ameer-bazzar-447011217" target="_blank" rel="noopener noreferrer"
-          >LinkedIn</a
-        >
-      </p>
+    <footer class="contact" id="contact">
+      <div class="wrap">
+        <h2>Need a system this solid for your business?</h2>
+        <p>Tell me how your business works today. I reply in English or Arabic.</p>
+        <div class="ways">
+          <a href="https://wa.me/972568429238" target="_blank" rel="noopener"><span>WhatsApp</span>+972 56 842 9238</a>
+          <a href="mailto:Bazzarameer3@gmail.com"><span>Email</span>Bazzarameer3@gmail.com</a>
+        </div>
+        <p class="foot">
+          <span>Created by Ameer Bazzar</span>
+          <a href="https://umsmotor.com" target="_blank" rel="noopener">umsmotor.com</a>
+          <a href="https://github.com/Ameer-bazzar1" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/ameer-bazzar-447011217" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
     </footer>
-
-    <script src="script.js"></script>
+    <script src="site.js" defer></script>
   </body>
 </html>
