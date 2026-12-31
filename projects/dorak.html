@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DORAK case study · Ameer Bazzar</title>
+    <meta name="description" content="DORAK is a group savings app for iOS and Android in English and Arabic, built by Ameer Bazzar with Flutter and Django." />
+    <link rel="canonical" href="https://ameer-bazzar1.github.io/ameer-portfolio/projects/dorak.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ameer-bazzar1.github.io/ameer-portfolio/projects/dorak.html" />
+    <meta property="og:title" content="DORAK case study · Ameer Bazzar" />
+    <meta property="og:description" content="DORAK is a group savings app for iOS and Android in English and Arabic, built by Ameer Bazzar with Flutter and Django." />
+    <meta property="og:image" content="https://ameer-bazzar1.github.io/ameer-portfolio/assets/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0b1a33" />
+    <link rel="icon" href="../assets/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="top top-plain" id="top">
+      <header class="bar wrap">
+        <a class="name" href="../index.html">Ameer Bazzar</a>
+        <nav aria-label="Main">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <section aria-label="Introduction">
+      <div class="hero wrap">
+        <h1>DORAK: group savings, without the spreadsheet</h1>
+        <div class="hero-side">
+          <p>A mobile app for savings circles, in English and Arabic. I created the app, the server, the admin tools and the security.</p>
+          <div class="actions">
+            <a class="btn btn-main" href="mailto:Bazzarameer3@gmail.com?subject=DORAK%20demo">Ask for a demo</a>
+            <a class="btn btn-line" href="../assets/DORAK_Case_Study.pdf" target="_blank" rel="noopener">Open the PDF</a>
+          </div>
+        </div>
+      </div>
+      </section>
+    </div>
+
+    <main id="main">
+      <section class="wrap" aria-label="Project summary">
+        <dl class="brief">
+          <div><dt>My role</dt><dd>Creator: app, server, security and hosting</dd></div>
+          <div><dt>Size</dt><dd>48 app screens, 1,700+ texts in two languages</dd></div>
+          <div><dt>Platforms</dt><dd>iOS and Android, for the Qatar market</dd></div>
+          <div><dt>Built with</dt><dd>Flutter, Django REST, PostgreSQL, Redis, Celery</dd></div>
+        </dl>
+      </section>
+      <section class="wrap case" aria-labelledby="d1">
+        <h2 id="d1">The problem</h2>
+        <div class="text">
+          <p class="big">Savings circles run on chats, spreadsheets and trust.</p>
+          <p>
+            In a savings circle, or jam‘iyya, members pay every month and take turns receiving the total. People miss
+            payments, receipts get lost, and nobody has a shared record of who paid and who is next. DORAK moves the
+            whole process into one app.
+          </p>
+        </div>
+      </section>
+      <section class="wrap case" aria-labelledby="d2">
+        <h2 id="d2">What I built</h2>
+        <div class="text">
+          <dl class="skill-list">
+            <div><dt>Member app</dt><dd>Join a group by invitation or QR code, pay, upload the receipt and follow every round. Sign in with fingerprint or face.</dd></div>
+            <div><dt>Admin tools</dt><dd>Check ID documents, approve members, review payments, set the payout order and export reports as PDF.</dd></div>
+            <div><dt>Money rules</dt><dd>The server sets every amount, so a phone cannot send a false one. Every change is logged.</dd></div>
+            <div><dt>Reminders</dt><dd>Automatic reminders in the seven days before a payment is due, push notifications and live updates.</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section class="wrap case" aria-labelledby="d3">
+        <h2 id="d3">Security</h2>
+        <div class="text">
+          <p class="big">People trust it with their money and their ID, so protection starts on the server.</p>
+          <ul class="plain">
+            <li>Two-factor sign-in, with one-time codes stored only as hashes.</li>
+            <li>Nobody can approve their own payment or create a payout for themselves.</li>
+            <li>Row-level security in the database for payments, ID checks and group membership.</li>
+            <li>Rate limits on sign-in, and sign-out everywhere after a password change.</li>
+            <li>Screenshots blocked on code and password screens, with extra checks on rooted phones.</li>
+          </ul>
+        </div>
+      </section>
+      <section class="wrap case end" aria-labelledby="d4">
+        <h2 id="d4">How it runs</h2>
+        <div class="text">
+          <p>
+            The Flutter app talks to a Django REST API with PostgreSQL and Redis. Celery handles scheduled reminders,
+            Django Channels sends live updates, and Firebase delivers notifications. Everything runs in Docker in the
+            cloud.
+          </p>
+          <p>The source code is private. I am happy to show a live demo.</p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let’s work together</h2>
+        <p>I am open to backend, SRE and full-stack roles, remote or with relocation. I reply in English or Arabic.</p>
+        <div class="ways">
+          <a href="mailto:Bazzarameer3@gmail.com"><span>Email</span>Bazzarameer3@gmail.com</a>
+          <a href="https://wa.me/972568429238" target="_blank" rel="noopener"><span>WhatsApp</span>+972 56 842 9238</a>
+        </div>
+        <p class="foot">
+          <span>Ameer Bazzar</span>
+          <a href="../assets/AmeerBazzar_CV.pdf">CV</a>
+          <a href="https://www.linkedin.com/in/ameer-bazzar-447011217" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Ameer-bazzar1" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Universal Motor Sport case study · Ameer Bazzar</title>
+    <meta name="description" content="How Ameer Bazzar designed and built one system for the website, counter, stock, suppliers and workshop of a tire and auto parts business in the U.S. Virgin Islands." />
+    <link rel="canonical" href="https://ameer-bazzar1.github.io/ameer-portfolio/projects/universal-motor-sport.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ameer-bazzar1.github.io/ameer-portfolio/projects/universal-motor-sport.html" />
+    <meta property="og:title" content="Universal Motor Sport case study · Ameer Bazzar" />
+    <meta property="og:description" content="How Ameer Bazzar designed and built one system for the website, counter, stock, suppliers and workshop of a tire and auto parts business in the U.S. Virgin Islands." />
+    <meta property="og:image" content="https://ameer-bazzar1.github.io/ameer-portfolio/assets/share.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0b1a33" />
+    <link rel="icon" href="../assets/icon.svg" type="image/svg+xml" />
+    <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="../site.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="top " id="top">
+      <header class="bar wrap">
+        <a class="name" href="../index.html">Ameer Bazzar</a>
+        <nav aria-label="Main">
+          <a href="../index.html">Home</a>
+          <a href="../index.html#experience">Experience</a>
+          <a href="../index.html#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <section aria-label="Introduction">
+      <div class="hero wrap">
+        <h1>Universal Motor Sport: one system for a whole business</h1>
+        <div class="hero-side">
+          <p>I created the website, sales counter, stock control and data behind a tire and auto parts business in St. Thomas, U.S. Virgin Islands.</p>
+          <div class="actions">
+            <a class="btn btn-main" href="https://umsmotor.com" target="_blank" rel="noopener">Visit umsmotor.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="stage wrap">
+        <img class="shot stage-wide" src="../assets/ums/website.webp" width="1600" height="843" alt="The Universal Motor Sport website, with a search box for a part, a car or a tire size" />
+        <img class="shot stage-phone" src="../assets/ums/sell-phone.webp" width="640" height="1385" alt="The staff sales screen on a phone" />
+      </div>
+      </section>
+    </div>
+
+    <main id="main">
+      <section class="wrap" aria-label="Project summary">
+        <dl class="brief">
+          <div><dt>My role</dt><dd>Creator of the system, and Sales Manager</dd></div>
+          <div><dt>What it covers</dt><dd>Website, counter, stock, suppliers, workshop, reports</dd></div>
+          <div><dt>Built with</dt><dd>Python, Django, PostgreSQL, Tailwind CSS, Claude API</dd></div>
+          <div><dt>Hosted on</dt><dd>Render, with photos in cloud storage</dd></div>
+        </dl>
+      </section>
+
+      <section class="wrap case" aria-labelledby="c1">
+        <h2 id="c1">The problem</h2>
+        <div class="text">
+          <p class="big">The business had no system. Nothing connected its stock, sales, suppliers and customers.</p>
+          <p>
+            That is hard for any shop, and harder for this one. A parts shop does not just sell products. It sells the
+            right product for one exact car.
+          </p>
+          <p>
+            The same brake pad has a factory number, a supplier number and several replacement numbers. Two cars from
+            the same year can need different parts because of the engine or the drive. Suppliers describe all of it
+            in their own spreadsheets, each in its own way.
+          </p>
+          <p>
+            An island adds more. Stock arrives by shipment, so ordering late means an empty shelf, and freight and
+            duty change what every piece really costs. The counter also has to keep selling when the internet does not.
+          </p>
+        </div>
+      </section>
+
+      <section class="wrap case" aria-labelledby="c2">
+        <h2 id="c2">The approach</h2>
+        <div class="text">
+          <p class="big">One database, one set of rules, and a permanent record of every change.</p>
+          <p>
+            I chose a single Django application over separate tools for the website, the counter and the stock. A
+            price, an offer or a stock count is calculated in one place, so the website and the cashier cannot
+            disagree.
+          </p>
+          <p>
+            Records of money and stock are never quietly edited. A mistake is corrected with a new entry, and the old
+            one stays. The system also checks itself: it compares every shelf count, price and sale with its history
+            and warns the owner if anything does not add up.
+          </p>
+        </div>
+      </section>
+
+      <section class="wrap section" id="system" aria-labelledby="system-title">
+        <div class="intro">
+          <h2 id="system-title">One system, from the supplier’s invoice to the customer’s receipt</h2>
+          <p>
+            Most shops run on a cash register, a few spreadsheets and somebody’s memory. This one runs on a single
+            system. Every screen reads the same records, so the counter, the stock room, the website and the owner
+            always see the same truth. Follow one part through it.
+          </p>
+        </div>
+
+        <ol class="journey">
+          <li>
+            <div class="words">
+              <h3>Order it before it runs out</h3>
+              <p>
+                The system studies how fast each part sells, how long its supplier takes and what is already on the
+                way. Then it says what to order, how many and by when, and prepares the order file for the supplier.
+              </p>
+            </div>
+            <img class="shot" src="../assets/ums/order.webp" width="1400" height="840" loading="lazy" alt="The What to order screen, listing parts to order now and parts already on the way" />
+          </li>
+          <li>
+            <div class="words">
+              <h3>Know what it really cost</h3>
+              <p>
+                When a delivery arrives, shipping, duty and tax are spread across every piece in the box. The shop
+                prices from the true landed cost, not the number printed on the invoice. Orders, invoices, payments
+                and supplier credits stay connected.
+              </p>
+            </div>
+            <img class="shot" src="../assets/ums/receive.webp" width="1400" height="840" loading="lazy" alt="The Receive a delivery screen, with quantities, invoice prices and shipping costs" />
+          </li>
+          <li>
+            <div class="words">
+              <h3>Sell it in seconds</h3>
+              <p>
+                Search or scan, choose cash or card, done. Offers, rewards and customer discounts are worked out
+                automatically. A discount over a person’s limit needs an owner’s approval. If the internet drops,
+                the counter keeps selling and sends the sales when the connection returns.
+              </p>
+            </div>
+            <img class="shot" src="../assets/ums/sell.webp" width="1600" height="900" loading="lazy" alt="The New sale screen, with parts, services, the total and the Cash and Card buttons" />
+          </li>
+          <li>
+            <div class="words">
+              <h3>Bring the customer back</h3>
+              <p>
+                Each customer has a purchase history, a car service record, warranties and reward progress. The system
+                shows who has a reward waiting and who has stopped coming, so the next conversation starts with a
+                reason to call.
+              </p>
+            </div>
+          </li>
+        </ol>
+        <p class="note">Screens show sample data. No real customer or sales figures appear on this page.</p>
+
+        <div class="under">
+          <h3>Built to be trusted with money</h3>
+          <ul>
+            <li><strong>Stock that adds up.</strong> Every change is a permanent record of who, when and why. The shelf count is always the sum of those records.</li>
+            <li><strong>No double selling.</strong> Two people can press the button at the same moment. Only one of them gets the last piece, and tests prove it.</li>
+            <li><strong>The right access for each person.</strong> Thirteen separate permissions, two-step sign-in for owners, and screens that lock themselves.</li>
+            <li><strong>Ready for a bad day.</strong> Nightly backups, an activity log nobody can edit, and undo for imports.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="data" aria-labelledby="c3">
+        <div class="wrap section">
+          <div class="intro">
+            <h2 id="c3">Four hard problems, and how I solved them</h2>
+          </div>
+
+          <article class="problem">
+            <div>
+              <h3>Two people sell the last piece at the same second</h3>
+              <p>
+                The database locks the part while a sale completes, so one sale goes through and the other is told the
+                shelf is empty. I test it with real simultaneous sales on PostgreSQL: the last piece, two tries to use one reward, and
+                one sale cancelled twice.
+              </p>
+            </div>
+            <div>
+              <h3>The internet drops in the middle of the day</h3>
+              <p>
+                The counter computer keeps its own copy of the parts and switches to an offline sales screen. Every
+                offline sale carries a one-time code, so it is recorded once, even if it is sent twice. If the shelf
+                was short, the system records why and asks the owner to look.
+              </p>
+            </div>
+          </article>
+
+          <article class="problem">
+            <div>
+              <h3>The invoice price is not the real cost</h3>
+              <p>
+                Shipping can be spread by piece or by value, while duty and tax follow the value of the goods. The
+                shares always add up to the full charge, to the cent.
+              </p>
+              <p>
+                In this example, a delivery carries $90 of shipping, spread by piece, and $55 of duty, spread by
+                value. A shop that looks only at the invoice would underprice both parts.
+              </p>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <caption>Landed cost of one piece (example figures)</caption>
+                <thead><tr><th scope="col">Per piece</th><th scope="col">Brake pads<span>20 pieces</span></th><th scope="col">Rotors<span>10 pieces</span></th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Invoice price</th><td>$30.00</td><td>$50.00</td></tr>
+                  <tr><th scope="row">Shipping</th><td>$3.00</td><td>$3.00</td></tr>
+                  <tr><th scope="row">Duty</th><td>$1.50</td><td>$2.50</td></tr>
+                </tbody>
+                <tfoot><tr><th scope="row">Real cost</th><td>$34.50</td><td>$55.50</td></tr></tfoot>
+              </table>
+            </div>
+          </article>
+
+          <article class="problem">
+            <div>
+              <h3>Supplier data is never clean</h3>
+              <p>
+                I loaded the car list from U.S. government sources: vehicle models from NHTSA and engines from the EPA.
+                Every supplier row is then matched against that list.
+              </p>
+              <p>
+                The rule I hold to is honesty. A car the system cannot recognize is reported, not guessed. When the
+                engine data is incomplete, the match is marked for a person to review. A wrong fit costs the shop a
+                return and a customer’s trust.
+              </p>
+            </div>
+            <ol class="steps">
+              <li><strong>Read</strong> Find the headings, whatever the supplier called them.</li>
+              <li><strong>Match</strong> Connect each row to a known car, engine and part number.</li>
+              <li><strong>Check</strong> Show what is new, what will change and what looks wrong.</li>
+              <li><strong>Confirm</strong> Save all of it or none of it, after a person agrees.</li>
+              <li><strong>Undo</strong> Put the import back if the file was the wrong one.</li>
+            </ol>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap section" id="data" aria-labelledby="data-title">
+        <div class="intro">
+          <h2 id="data-title">Clean data is what makes it work</h2>
+          <p>A customer should not need to know how a supplier writes things. The system reads it the way people type it.</p>
+        </div>
+        <div class="data-grid">
+            <form class="reader" id="reader" novalidate>
+              <label for="size">Try it. Type a tire size any way you like.</label>
+              <input id="size" name="size" type="text" value="P225 45ZR17 94V" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="30" aria-describedby="reader-note" />
+              <div class="tries" role="group" aria-label="Examples">
+                <button type="button">2254517</button>
+                <button type="button">lt265 70 17</button>
+                <button type="button">205-55-16</button>
+              </div>
+              <div aria-live="polite">
+                <output class="clean" id="clean" for="size">225/45R17</output>
+                <p id="explain">225 mm wide, sidewall 45% of the width, for a 17 inch wheel. About 25.0 inches tall.</p>
+              </div>
+              <p class="reader-note" id="reader-note">This follows the same reading rule for standard sizes as the shop’s own search.</p>
+            </form>
+            <dl class="work">
+              <div>
+                <dt>Which part fits which car</dt>
+                <dd>Parts are matched by year, make, model, engine and drive, built on U.S. government vehicle data. A customer can enter a VIN and the car fills itself in.</dd>
+              </div>
+              <div>
+                <dt>Imports that check first</dt>
+                <dd>Every spreadsheet is examined before anything is saved. The screen shows what is new, what will change and which rows need fixing. A finished import can be put back.</dd>
+              </div>
+              <div>
+                <dt>One part, many numbers</dt>
+                <dd>Factory, supplier and replacement numbers all lead to the same part. Dashes and spaces make no difference.</dd>
+              </div>
+              <div>
+                <dt>Prices with a safety net</dt>
+                <dd>A price that suddenly falls by half, triples or drops below cost is stopped and must be confirmed by a person.</dd>
+              </div>
+            </dl>
+        </div>
+      </section>
+
+      <section class="wrap case" aria-labelledby="ai-title">
+        <h2 id="ai-title">Where AI fits in</h2>
+        <div class="text">
+          <p class="big">AI helps the owner get answers, and it helped me build faster without lowering the standard.</p>
+          <p>
+            Inside the system, I built an assistant on the Claude API. The owner asks a question in plain words, and the
+            assistant looks up the answer with read-only tools. Every number comes from the shop’s own records. It
+            cannot change anything, and it is never given customer names or phone numbers.
+          </p>
+          <p>
+            During development, I directed AI coding agents with Claude Code across more than 250 pull requests. The
+            5,490 automated tests are what keep that speed safe.
+          </p>
+        </div>
+      </section>
+
+      <section class="wrap section" id="sales" aria-labelledby="sales-title">
+        <div class="sales-grid">
+          <div class="intro">
+            <h2 id="sales-title">I manage sales, so I built for the conversation</h2>
+            <p>
+              As Sales Manager for Universal Motor Sport, I see the business from the customer’s side as well as the
+              code’s. People rarely ask for a part number. They describe a car, a noise or a worn tire, and they want
+              a clear answer from someone they can trust.
+            </p>
+            <p>
+              That is why communication sits at the center of this system. It gives the person selling a quick,
+              honest answer, and gives the customer an easy way to say yes.
+            </p>
+          </div>
+          <ul class="talk">
+            <li>
+              <h3>Easy to reach</h3>
+              <p>WhatsApp, phone and email are one tap away, and the message already names the part and the car.</p>
+            </li>
+            <li>
+              <h3>Spoken in their language</h3>
+              <p>The website works in English, Spanish and French.</p>
+            </li>
+            <li>
+              <h3>Clear offers</h3>
+              <p>Written quotes, visible discounts and rewards the customer can follow.</p>
+            </li>
+            <li>
+              <h3>Trade relationships</h3>
+              <p>Mechanics and wholesale buyers have their own accounts and their own prices.</p>
+            </li>
+          </ul>
+          <img class="shot talk-phone" src="../assets/ums/website-phone.webp" width="640" height="1385" loading="lazy" alt="The website on a phone, with Call, WhatsApp and Email buttons fixed at the bottom" />
+        </div>
+      </section>
+
+      <section class="wrap facts" aria-label="The system in numbers">
+        <dl>
+          <div><dt>automated tests in the code</dt><dd>5,490</dd></div>
+          <div><dt>car models in the fitment database</dt><dd>1,072</dd></div>
+          <div><dt>engines matched to those cars</dt><dd>2,268</dd></div>
+          <div><dt>languages on the website</dt><dd>3</dd></div>
+        </dl>
+      </section>
+
+      <section class="wrap case" aria-labelledby="c5">
+        <h2 id="c5">Where it stands</h2>
+        <div class="text">
+          <p class="big">A working system with 5,490 automated tests in its code, and room to grow.</p>
+          <p>
+            The tests cover money, stock, permissions, imports and what a customer is allowed to see, so new features
+            do not break old promises.
+          </p>
+          <p>
+            Online card payment through Clover is also built and ready to connect.
+          </p>
+          <p>
+            The result that matters most is simpler. The person at the counter can give a customer a clear answer, and the
+            owner can trust the number on the screen.
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let’s work together</h2>
+        <p>I am open to backend, SRE and full-stack roles, remote or with relocation. I reply in English or Arabic.</p>
+        <div class="ways">
+          <a href="mailto:Bazzarameer3@gmail.com"><span>Email</span>Bazzarameer3@gmail.com</a>
+          <a href="https://wa.me/972568429238" target="_blank" rel="noopener"><span>WhatsApp</span>+972 56 842 9238</a>
+        </div>
+        <p class="foot">
+          <span>Ameer Bazzar</span>
+          <a href="../assets/AmeerBazzar_CV.pdf">CV</a>
+          <a href="https://www.linkedin.com/in/ameer-bazzar-447011217" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Ameer-bazzar1" target="_blank" rel="noopener">GitHub</a>
+        </p>
+      </div>
+    </footer>
+    <script src="../site.js" defer></script>
+  </body>
+</html>
